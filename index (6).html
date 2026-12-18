@@ -24,13 +24,13 @@
     .screen { position:absolute; inset:0; }
 
     /* Main menu */
-    #menuScreen { overflow-y:auto; display:flex; align-items:center; justify-content:center; padding:24px; background:
+    #menuScreen { overflow-y:auto; display:flex; align-items:flex-start; justify-content:center; padding:24px; background:
       radial-gradient(ellipse at 74% 22%, rgba(234,180,95,.24), transparent 25%),
       linear-gradient(180deg,#56506a 0%,#a76d60 43%,#d19a68 65%,#4a4654 65%,#28283a 100%); }
     #menuScreen:before,#menuScreen:after { content:""; position:absolute; pointer-events:none; left:-5%; right:-5%; height:26%; bottom:0; }
     #menuScreen:before { background:#444455; clip-path:polygon(0 40%,12% 18%,24% 54%,38% 12%,53% 52%,68% 20%,82% 48%,100% 10%,100% 100%,0 100%); opacity:.8; }
     #menuScreen:after { height:18%; background:#303144; clip-path:polygon(0 45%,18% 5%,32% 65%,48% 20%,66% 70%,83% 18%,100% 55%,100% 100%,0 100%); }
-    .menu-shell { width:min(1040px,100%); max-height:calc(100dvh - 48px); overflow:auto; position:relative; z-index:1; display:grid; grid-template-columns:1.04fr .96fr; gap:24px; align-items:stretch; }
+    .menu-shell { width:min(1040px,100%); max-height:calc(100dvh - 48px); margin-block:auto; overflow:auto; position:relative; z-index:1; display:grid; grid-template-columns:1.04fr .96fr; gap:24px; align-items:stretch; }
     .hero-card,.menu-card { border:3px solid #211f31; outline:1px solid rgba(245,230,200,.55); background:rgba(40,40,58,.91); box-shadow:8px 8px 0 var(--shadow); }
     .hero-card { padding:clamp(22px,4vw,48px); min-height:485px; display:flex; flex-direction:column; justify-content:space-between; }
     .eyebrow { color:var(--gold); letter-spacing:3px; font-size:10px; text-transform:uppercase; }
